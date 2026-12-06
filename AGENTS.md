@@ -3,11 +3,6 @@
 `itchio` is a client for the itch.io server-side API and its `<user>.itch.io/<game>` page addresses, signed with the
 user's own API key. It imports only the standard library and go-httpkit, and never a package that consumes it.
 
-## Gate
-
-`gate` is the command. Each override in `.gate.toml` is there because a runner
-cannot resolve that check from PATH.
-
 ## Shape
 
 - `Client.get` is the single JSON request path: it refuses an empty key before sending (`ErrNeedsKey`), caps the
