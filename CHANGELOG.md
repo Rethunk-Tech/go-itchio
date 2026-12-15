@@ -6,6 +6,8 @@ Notable changes to `go-itchio`. The format follows
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-15
+
 ### Changed
 
 - Dependencies updated (go-httpkit v0.3.3).
